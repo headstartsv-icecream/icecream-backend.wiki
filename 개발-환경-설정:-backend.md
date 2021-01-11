@@ -1,4 +1,4 @@
-#### 0. 프로그램 설치
+#### 프로그램 설치
 
 - Git
 - Node.js v14 이상
@@ -13,7 +13,7 @@ VSCode에서 프로젝트에서 권장하는 확장 프로그램(ESLint, Prettie
 
 ```shell
 > git clone https://github.com/headstartsv-icecream/icecream-backend.git
-> cd icecream-backend
+> cd icecream-backend/backend
 > code .
 ```
 
